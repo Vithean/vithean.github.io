@@ -16,6 +16,40 @@ the search box at the top of the page (<kbd>Ctrl</kbd> + <kbd>K</kbd>).
 
 ## 2026
 
+<!-- DRAFT: set the month to the production release of 2.5.0–2.8.0 before publishing. -->
+### December 2026
+
+**New**
+
+- **One sign-in for Vithean and My Portal.** Signing in to one signs you in to
+  the other, and signing out of one signs you out of both. Open any of your
+  companies from My Portal with **Open in app**. See [Signing in](/get-started/sign-in/).
+- **Continue with Google.** Link your Google account and sign in with it.
+- **Invite people who already use Vithean.** Settings › Users › Add looks the
+  person up by email, username or phone; they accept the invitation and keep one
+  sign-in for all their companies.
+- **Remove and restore access, hand over ownership.** People who leave keep their
+  name on the documents they prepared. See [User Administration](/system-setup/user-administration/).
+- **Support tickets.** Ask the Vithean team for help from inside Vithean and
+  follow the answer. See [Support tickets](/system-setup/support/).
+- **Notifications.** The bell tells you about approvals, support replies, your
+  subscription, your team and security, plus a daily summary; choose what you get
+  and link Telegram to get them there too. See [Notifications](/system-setup/notifications/).
+- **Official invoices.** Request the official invoice for a paid subscription
+  order and download it, and print the official receipt. Your billing profile is
+  kept in My Portal. See [Subscription](/get-started/subscription/).
+- **Announcements** from the Vithean team, such as planned maintenance, show as a
+  short banner.
+
+**Improved**
+
+- **Grace period.** After a paid subscription ends you can keep working for a few
+  days; a banner shows when the system becomes read-only.
+- **Sign-up** has a clearer plan page with the current promotions.
+- **Security.** You are told about sign-ins from a new device, password and role
+  changes; **Active sessions** shows where you are signed in.
+- **Faster first load**, especially the sign-in page.
+
 ### July 2026
 
 **New**
@@ -277,6 +311,7 @@ tool. The integration covers:
 
 | Date | What changed |
 |---|---|
+| December 2026 | New pages: [Signing in](/get-started/sign-in/), [Notifications](/system-setup/notifications/), [Support tickets](/system-setup/support/); [User Administration](/system-setup/user-administration/) and [Subscription](/get-started/subscription/) rewritten; FAQ updated |
 | August 2026 | Added a [What is Vithean?](/about/) overview and expanded the [FAQ](/troubleshoot/faq/) from a single link to a full set of answers |
 | December 2025 | Manual simplified for public use and published as a web document |
 

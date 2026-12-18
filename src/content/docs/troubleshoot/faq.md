@@ -207,14 +207,47 @@ it enabled.
 
 ### Can I change my plan later?
 
-Yes, you can move between plans as your business changes. Contact
-<sales@vithean.com> to arrange it.
+Yes, you can move between plans as your business changes: go to
+**Settings › Subscription** and choose **Upgrade your plan**, or contact
+<sales@vithean.com>. See [Subscription](/get-started/subscription/).
+
+### How do I get an official invoice for my subscription?
+
+In **Settings › Subscription**, find the paid order in the payment history and
+click **Request official invoice**. Invoices are made out to your company's
+billing profile, which you keep up to date in My Portal. See
+[Subscription](/get-started/subscription/).
 
 ### How many users do I get?
 
 You can add users **up to the limit of the package you purchased**. Add and
 manage them in [User Administration](/system-setup/user-administration/), where
-you also set each user's role and permissions.
+you also set each user's role and permissions. Someone who already uses Vithean
+for another company is **invited** and keeps one sign-in for all their companies.
+
+### Someone left our company. What happens to their records?
+
+Choose **Remove access** on their user. They can no longer open your company,
+but documents they prepared or approved keep their name. You can restore their
+access later. See [User Administration](/system-setup/user-administration/).
+
+## Signing in
+
+### Can I sign in with Google?
+
+Yes, once you link your Google account: profile menu › **Google account**. After
+that, use **Continue with Google** on the sign-in page. See
+[Signing in](/get-started/sign-in/).
+
+### I work for more than one company. Do I need several accounts?
+
+No. One Vithean account works for all your companies. Open **My Portal** from
+your profile menu and choose **Open in app** next to the company.
+
+### Why was my sign-in refused with "maximum concurrent login session"?
+
+You are still signed in on another device. Sign out there, or wait until that
+session times out. See [Signing in](/get-started/sign-in/).
 
 ## Setting up your company
 
@@ -340,6 +373,8 @@ The manual may lag slightly behind the latest release. Check the
 
 ### I still need help
 
+* **Inside Vithean:** click the **Support** button (lifebuoy) in the top bar and
+  open a ticket — see [Support tickets](/system-setup/support/)
 * **Support:** <support@vithean.com>
 * **Sales:** <sales@vithean.com>
 * **Phone / Telegram:** [+855 95 56 95 68](tel:+85595569568) /

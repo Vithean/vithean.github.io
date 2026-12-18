@@ -275,6 +275,7 @@ export default defineConfig({
           items: [
             { label: 'Subscription', slug: 'get-started/subscription' },
             { label: 'How to sign up', slug: 'get-started/signup' },
+            { label: 'Signing in', slug: 'get-started/sign-in' },
             { label: 'Initial company setup', slug: 'get-started/initial-company-setup' },
           ],
         },
@@ -285,6 +286,8 @@ export default defineConfig({
             { label: 'Advance Setting', slug: 'system-setup/advance-setting' },
             { label: 'User Administration', slug: 'system-setup/user-administration' },
             { label: 'Change Language', slug: 'system-setup/change-language' },
+            { label: 'Notifications', slug: 'system-setup/notifications' },
+            { label: 'Support tickets', slug: 'system-setup/support' },
           ],
         },
         {
