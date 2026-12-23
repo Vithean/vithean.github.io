@@ -16,7 +16,6 @@ the search box at the top of the page (<kbd>Ctrl</kbd> + <kbd>K</kbd>).
 
 ## 2026
 
-<!-- DRAFT: set the month to the production release of 2.5.0–2.8.0 before publishing. -->
 ### December 2026
 
 **New**
